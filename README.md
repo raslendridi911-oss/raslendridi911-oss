@@ -1,16 +1,30 @@
-## Hi there 👋
+# Raslen Dridi
 
-<!--
-**raslendridi911-oss/raslendridi911-oss** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Étudiant en Mathématiques-Informatique à l'Université de Strasbourg.
+Passionné par le développement web, l'IA et la robotique.
+Disponible pour un stage en informatique.
 
-Here are some ideas to get you started:
+## Stack technique
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Langages :** Python — C — JavaScript — PHP — HTML/CSS
+
+**Base de données :** MySQL
+
+**Outils :** Docker — Git
+
+## Langues
+
+Français C2 — Anglais C2 — Arabe C2
+
+## Projet principal
+
+**Webpool — Site CV Fullstack**
+Site web dynamique réalisé dans le cadre du Web Pool Epitech.
+- Backend PHP avec API REST complète (CRUD)
+- Base de données MySQL avec 4 tables liées
+- Frontend responsive avec animations CSS
+- Déployable en une commande : `docker compose up --build`
+
+## Me contacter
+
+raslendridi911@gmail.com
